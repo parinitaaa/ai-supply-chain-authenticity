@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+web3
+python-dotenv
+pymongo
+anthropic
+qrcode
+pillow
+pydantic-settings
